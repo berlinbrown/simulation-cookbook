@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Umbra RPG • Ashenford</title>
+    <style>
+      body {
+        margin: 0;
+        background: #14131c;
+        color: #fff0cc;
+        font-family: Georgia, serif;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+      }
+      header {
+        position: absolute;
+        top: 4%;
+        left: 3%;
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        text-shadow: 0 2px 7px black;
+        pointer-events: none;
+      }
+      strong {
+        font-weight: 400;
+        letter-spacing: 6px;
+        font-size: 23px;
+      }
+      small {
+        display: block;
+        font: 10px Georgia;
+        letter-spacing: 4px;
+        color: #efc989;
+        margin-top: 5px;
+      }
+      nav {
+        position: absolute;
+        bottom: 5%;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        background: #0d1016de;
+        border: 1px solid #cfaa7188;
+        padding: 4px;
+        box-shadow: 0 5px 25px #0008;
+        border-radius: 4px;
+      }
+      button {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 12px 19px;
+        background: none;
+        color: #e8d9bf;
+        border: 1px solid transparent;
+        font: 11px Georgia;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+      button.on,
+      button:hover {
+        background: #69462266;
+        border-color: #c99b59;
+        color: #ffda97;
+      }
+      svg {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.4;
+      }
+      aside {
+        position: absolute;
+        bottom: calc(5% + 66px);
+        width: 100%;
+        text-align: center;
+        text-shadow: 0 1px 4px black;
+        font: 13px Georgia;
+        pointer-events: none;
+      }
+      body.hide :is(header, nav, aside) {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <svg
+        width="43"
+        height="56"
+        viewBox="0 0 44 56"
+        style="color: #ffd58c; filter: drop-shadow(0 2px 3px black)"
+      >
+        <path d="M22 2L42 28 22 54 2 28Z" />
+        <path fill="currentColor" d="M23 13A15 15 0 1 0 36 34Q12 40 23 13Z" />
+        <path fill="currentColor" d="M27 19l1 6 5 1-5 1-1 6-1-6-5-1 5-1Z" />
+      </svg>
+      <div><strong>UMBRA</strong><small>RPG</small></div>
+    </header>
+    <aside hidden>WASD to move · Drag to look · Shift to run · H to hide controls</aside>
+    <nav>
+      <button class="on">
+        <svg width="17" height="17" viewBox="0 0 18 18">
+          <rect x="1" y="4" width="11" height="10" rx="2" />
+          <path d="M12 7l5-3v10l-5-3Z" /></svg
+        >Cinematic</button
+      ><button>
+        <svg width="17" height="17" viewBox="0 0 18 18">
+          <circle cx="9" cy="9" r="8" />
+          <path d="M13 4L7 8l-2 6 6-4Z" /></svg
+        >Explore
+      </button>
+    </nav>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>
