@@ -1,0 +1,32 @@
+# Blender backups
+*.blend1
+*.blend2
+*.blend[0-9]*
+
+# Generated videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Render output
+renders/
+frames/
+previews/
+
+# Simulation caches
+cache/
+blendcache_*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
